@@ -1,0 +1,9 @@
+{
+  "system": "Analog RF Receiver Front-End Cascade (SAW BPF + GaAs LNA + Image BPF + Mixer)",
+  "total_gain_db": 22.0,
+  "cascaded_noise_figure_db": 2.94,
+  "cascaded_iip3_dbm": -3.02,
+  "input_p1db_dbm": -12.62,
+  "sensitivity_mds_1mhz_dbm": -101.06,
+  "sfdr_1mhz_db": 72.03
+}
