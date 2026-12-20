@@ -4,3 +4,11 @@ An industrial-grade **Analog RF Hardware & Receiver Lineup Engineering Suite** i
 
 ## Analog RF Hardware Cascade & Linearity Dashboard
 ![Analog RF Dashboard](results/analog_rf_cascade_dashboard.png)
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
